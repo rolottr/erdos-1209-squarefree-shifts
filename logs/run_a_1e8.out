@@ -1,0 +1,10 @@
+phase2_primes=5760017 primes_with_Tprime_1=0
+N=100000000 p0=12000 P=100000000
+phase1_primes=1438 orbit_states=1564801668 largest_orbit=32953340 largest_orbit_p=11483
+phase1_survivors=2 final_survivors=2 phase2_witnesses=0
+SURVIVOR -1
+SURVIVOR 1
+max_witness_p=11497 max_witness_n=50625 max_witness_k=2181942 max_witness_k_n=-68841905
+sha256_wp=1202d67df5941a3201431ca04068d28bbd3f48975500b37708878924cc4d7086
+certificate_sha256_le_u32_p_u32_k=f708f5528c4f4684b1681e750929cfdfe4b49ac0ea68927db5e541d910553ca0
+sidecar_entries=2 total_time=94.31s

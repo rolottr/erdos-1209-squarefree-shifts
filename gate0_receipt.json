@@ -1,0 +1,13 @@
+{
+  "exit_code": 0,
+  "mem_limit": "2G",
+  "script": "verify.py",
+  "script_sha256": "bd67ce3894cd9a7a3663ad47f06feffcb5f8bc6e3eb89d6a6d650b5abf7b49d6",
+  "status": "pass",
+  "stdout_bytes": 487,
+  "stdout_sha256": "6c8f40e3eaeb4e897166bdfcab4584155e20e501a4656535f6691c1ffb8cf76d",
+  "stdout_tail": "Erdos #1209 always-squarefree shifts: verification report\ncertificate range |n| <= 1000000: multiples of 4 with the implicit witness (2,1): 500001\nwitness congruences re-checked: 1499998\nindependent orbit recomputation |n| <= 1000, primes <= 400: 175466 orbit states, largest orbit 31862, 1986 witnesses agree with the certificate\nsurvivor criterion (odd part of ord_{p^2}(2) != 1) verified for all 9592 primes <= 100000\nrun logs of methods A and B consistent for N = 1e6, 1e7, 1e8\nPASS\n",
+  "stdout_truncated": false,
+  "timeout_seconds": 10.0,
+  "wall_seconds": 1.532
+}

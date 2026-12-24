@@ -1,0 +1,7 @@
+B: N=1000000 P=100000000 survivors=2 sha256_pmin=fa069ea73ca33c0ab3e0d1e40c3ccc1cc80c4b0121804f17800e9867f8bf5bbd
+B_SURVIVOR -1
+B_SURVIVOR 1
+B: p_min hash matches the expected value
+B: prime_min mismatches=0 ; congruence checks=1999999 failures=0 ; simulation checks=366 failures=0 ; missing=0
+B: VERDICT AGREE
+B: total_time=13.18s
